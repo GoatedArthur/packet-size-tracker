@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "packetsizetracker",
+  "version": "${version}",
+  "name": "Packet Size Tracker",
+  "description": "Shows the real network packet size of an ItemStack (Data Components) in tooltips.",
+  "authors": [
+    "Arthur"
+  ],
+  "contact": {
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.arthur.packetsizetracker.client.PacketSizeTrackerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

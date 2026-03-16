@@ -1,0 +1,8 @@
+{
+  "tooltip.packetsizetracker.packet_size": "Packet Size: %s B / %s %s",
+  "tooltip.packetsizetracker.stack_total": "(x%s) Hypothetical total: %s B / %s %s",
+  "tooltip.packetsizetracker.container_total": "Container total: %s B / %s %s",
+  "tooltip.packetsizetracker.packet_limit_exceeded": "PACKET LIMIT EXCEEDED (Your Game May Crash)",
+  "tooltip.packetsizetracker.component_header": "Heaviest components:",
+  "tooltip.packetsizetracker.component_line": "%s: %s B"
+}
